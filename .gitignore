@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Airflow
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+logs/
+
+# Processed data (generated at runtime)
+data/processed/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Env
+.env
+*.env
+
+# Helper scripts (not part of deliverables)
+start_mlflow.py
+take_*.py
+fix_*.py
+start_airflow*.py
